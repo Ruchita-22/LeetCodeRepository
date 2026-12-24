@@ -816,4 +816,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0142-linked-list-cycle-ii) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->

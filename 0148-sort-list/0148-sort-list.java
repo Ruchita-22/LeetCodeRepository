@@ -12,16 +12,22 @@ class Solution {
     public ListNode sortList(ListNode head) {
         return mergeSort(head);
     }
-    public ListNode mergeSort(ListNode head) {
+
+    private ListNode mergeSort(ListNode head) {
         if(head == null || head.next == null)   return head;
+
         ListNode prev = middleNode(head);
         ListNode m = prev.next;
         prev.next = null;
+
         ListNode list1 = mergeSort(head);
         ListNode list2 = mergeSort(m);
-        return mergeTwoLists(list1, list2);
+        return mergeTwoLists(list1,list2);
+
+
     }
-    public ListNode middleNode(ListNode head) {
+
+    private ListNode middleNode(ListNode head) {
         ListNode fast = head, slow = head, prev = null;
 
         while(fast != null && fast.next != null) {
@@ -30,13 +36,12 @@ class Solution {
             fast = fast.next.next;
         }
         return prev;
-
+        
     }
 
-    public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
-        
-        ListNode dummyHead = new ListNode(-1);
-        ListNode curr1 = list1, curr2 = list2, curr = dummyHead;
+    private ListNode mergeTwoLists(ListNode list1, ListNode list2) {
+        ListNode head = new ListNode(-1);
+        ListNode curr1 = list1, curr2 = list2, curr = head;
 
         while(curr1 != null && curr2 != null) {
             if(curr1.val <= curr2.val) {
@@ -51,12 +56,8 @@ class Solution {
                 curr.next = null;
             }
         }
-        if(curr1 != null) {
-            curr.next = curr1;
-        }
-        if(curr2 != null) {
-            curr.next = curr2;
-        }
-        return dummyHead.next;
+        if(curr1 != null)   curr.next = curr1;
+        if(curr2 != null)   curr.next = curr2;
+        return head.next;
     }
 }

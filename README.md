@@ -584,6 +584,7 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0102-binary-tree-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0279-perfect-squares](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0322-coin-change) |
 ## Greedy
@@ -696,6 +697,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0102-binary-tree-level-order-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Design
 |  |
@@ -717,6 +719,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0102-binary-tree-level-order-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0789-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -834,4 +837,5 @@
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 <!---LeetCode Topics End-->

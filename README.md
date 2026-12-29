@@ -91,6 +91,7 @@
 | [0904-fruit-into-baskets](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0981-time-based-key-value-store](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0981-time-based-key-value-store) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1087-longest-arithmetic-subsequence](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1087-longest-arithmetic-subsequence) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1248-count-number-of-nice-subarrays) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -517,6 +518,7 @@
 | [0846-hand-of-straights](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0846-hand-of-straights) |
 | [0881-boats-to-save-people](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0948-bag-of-tokens) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1503-reducing-dishes](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1503-reducing-dishes) |
@@ -587,6 +589,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0279-perfect-squares](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0322-coin-change) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Greedy
 |  |
 | ------- |
@@ -699,6 +702,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0789-kth-largest-element-in-a-stream) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Design
 |  |
 | ------- |
@@ -721,6 +725,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0789-kth-largest-element-in-a-stream) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Data Stream
 |  |
 | ------- |
@@ -838,4 +843,5 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 <!---LeetCode Topics End-->

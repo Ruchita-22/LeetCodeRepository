@@ -15,15 +15,12 @@
  */
 class Solution {
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        return pathSum(root, targetSum);
-    }
-    private static boolean pathSum(TreeNode root, int targetSum){
         if(root == null)    return false;
-        if(root.left == null && root.right==null && targetSum == root.val) return true;
+        if(root.left == null && root.right == null && targetSum == root.val)    return true;
+
+        boolean l = hasPathSum(root.left, targetSum - root.val);
+        boolean r = hasPathSum(root.right, targetSum - root.val);
         
-        boolean l = pathSum(root.left, targetSum - root.val);
-        boolean r = pathSum(root.right, targetSum - root.val);
         return l || r;
-        
     }
 }

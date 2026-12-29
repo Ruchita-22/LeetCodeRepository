@@ -711,6 +711,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0437-path-sum-iii](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0437-path-sum-iii) |
+| [0543-diameter-of-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0543-diameter-of-binary-tree) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Design
@@ -740,6 +741,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0437-path-sum-iii](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0437-path-sum-iii) |
+| [0543-diameter-of-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0543-diameter-of-binary-tree) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0789-kth-largest-element-in-a-stream) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Data Stream
@@ -865,5 +867,10 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0199-binary-tree-right-side-view) |
 | [0437-path-sum-iii](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0437-path-sum-iii) |
+| [0543-diameter-of-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->

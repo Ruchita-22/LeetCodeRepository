@@ -14,21 +14,24 @@
  * }
  */
 class Solution {
-    static int sum = 0;
-    
+    int sum = 0;
+        
     public int sumNumbers(TreeNode root) {
         sum = 0;
-        preorder(root, "");
+        hasPath(root, "");
         return sum;
     }
-    public void preorder(TreeNode root, String str) {
+    private void hasPath(TreeNode root, String s) {
         if(root == null)    return;
-        str += root.val;
+
+        s = s + root.val;
+
         if(root.left == null && root.right == null) {
-            sum += Integer.parseInt(str);
-        } else {
-            preorder(root.left, str);
-            preorder(root.right, str);
+            sum += Integer.parseInt(s);
+            return;
         }
+
+        hasPath(root.left, s);
+        hasPath(root.right, s);
     }
 }

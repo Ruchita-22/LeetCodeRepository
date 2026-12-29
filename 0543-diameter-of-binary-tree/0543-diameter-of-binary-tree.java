@@ -14,20 +14,21 @@
  * }
  */
 class Solution {
-    static int ans; 
+    int maxH = 0;
     public int diameterOfBinaryTree(TreeNode root) {
-        ans = -1;
+        maxH = 0;
         height(root);
-        return ans;
+        return maxH;
     }
-    public int height(TreeNode root) {
-        if(root == null)    return -1;
+
+    private int height(TreeNode root) {
+        if(root == null)    return 0-1;
+
+        int left = height(root.left);
+        int right = height(root.right);
         
-        int l = height(root.left);
-        int r = height(root.right);
-        
-        ans = Math.max(ans, l+r+2);
-        //System.out.println("root="+ root.val + " l="+ l + " r="+r+ " ans="+ ans);
-        return Math.max(l,r)+1;
+        maxH = Math.max(maxH, 2+left+right);
+
+        return 1 + Math.max(left,right);
     }
 }

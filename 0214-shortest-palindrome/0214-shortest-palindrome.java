@@ -1,49 +1,37 @@
 class Solution {
- 
-    public String shortestPalindrome(String s) {
-
-        String rev = new StringBuilder(s).reverse().toString();
-        String temp = s + "$" + rev;
-        int[] z = zFunction(temp);
-
-        int longestPalPrefix = 0;
-
-        for (int i = 0; i < temp.length(); i++) {
-            if (i + z[i] == temp.length()) {
-                longestPalPrefix = Math.max(longestPalPrefix, z[i]);
+    
+    public String shortestPalindrome(String t) {
+        String revT = new StringBuilder(t).reverse().toString();
+        String s = t + "$" + revT;
+        int z[] = getZarr(s);
+        //System.out.println(Arrays.stream(z).boxed().collect(Collectors.toList()));
+        int ans = 0;
+        for(int i = 0; i < s.length(); i++) {
+            if(i+z[i] == s.length()) {
+                ans = Math.max(ans, z[i]);
             }
         }
-
-        String suffix = s.substring(longestPalPrefix);
-
-        return new StringBuilder(suffix).reverse().toString() + s;
+        int longestSuffix = ans;
+        String s1 = t.substring(ans);
+        return new StringBuilder(s1).reverse().toString() + t ;
+        
     }
+    private int[] getZarr(String s) {
+        int z[] = new int[s.length()];
 
-    private int[] zFunction(String s) {
-
-        int n = s.length();
-        int[] z = new int[n];
-
-        int l = 0;
-        int r = 0;
-
-        for (int i = 1; i < n; i++) {
-
-            if (i <= r) {
-                z[i] = Math.min(r - i + 1, z[i - l]);
+        int l = 0, r = 0;
+        for(int i = 1; i < s.length(); i++) {
+            if(i <= r) {
+                z[i] = Math.min(z[i-l], r-i+1);
             }
-
-            while (i + z[i] < n &&
-                   s.charAt(z[i]) == s.charAt(i + z[i])) {
+            while(i+z[i] < s.length() && s.charAt(z[i]) == s.charAt(i+z[i])) {
                 z[i]++;
             }
-
-            if (i + z[i] - 1 > r) {
+            if(r < i+z[i]-1) {
                 l = i;
-                r = i + z[i] - 1;
+                r = i+z[i]-1;
             }
         }
-
         return z;
     }
 }

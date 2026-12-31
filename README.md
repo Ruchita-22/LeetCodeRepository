@@ -885,4 +885,16 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0037-sudoku-solver) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->

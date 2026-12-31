@@ -893,8 +893,10 @@
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->

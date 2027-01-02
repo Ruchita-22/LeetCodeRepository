@@ -1,17 +1,16 @@
 class Solution {
     public int maximumCandies(int[] candies, long k) {
-        
-        long minCandies = 1, maxCandies = 0, sum = 0;
+        long min = 1,  max = -1;
+        long sum = 0;
         for(int candie : candies) {
-            maxCandies = Math.max(maxCandies, candie);
+            max = Math.max(max, candie);
             sum += candie;
         }
-        if(sum < k)  return 0;
-
-        long s = minCandies, e = maxCandies;
         long ans = 0;
+        long s = min, e = max;
         while(s <= e) {
             long m = s + (e-s)/2;
+
             if(isPossible(candies, m, k)) {
                 ans = m;
                 s = m+1;
@@ -20,12 +19,15 @@ class Solution {
             }
         }
         return (int)ans;
+        
     }
-    private boolean isPossible(int nums[], long m, long k) {
-        long totalChildren = 0;
-        for(int num : nums){
-           totalChildren += num/m;
+
+    private boolean isPossible(int[] nums, long m, long k) {
+        long count = 0;
+
+        for(int num : nums) {
+            count += num/m;
         }
-        return totalChildren >= k ? true : false;
+        return count >= k ? true : false;
     }
 }

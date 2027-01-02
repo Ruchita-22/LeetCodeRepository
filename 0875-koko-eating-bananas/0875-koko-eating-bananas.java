@@ -1,30 +1,40 @@
 class Solution {
-    public int minEatingSpeed(int[] piles, int h) {
+    public int minEatingSpeed(int[] nums, int k) {
         
-        long minBanana = 1, maxBanana = 0;
-        for(int pile : piles) {
-            maxBanana += pile;
+        long min = 1, max = 0;
+
+        for (int num : nums) {
+            max += num;
         }
-        
-        long s =  minBanana, e = maxBanana;
-        long ans = 0;
-        while(s <= e) {
-            long m = s + (e-s)/2;
-            if(isPossible(piles, m, h)) {
+
+        long s = min, e = max;
+        long ans = -1;
+
+        while (s <= e) {
+
+            long m = s + (e - s) / 2;
+
+            if (isPossible(nums, m, k)) {
                 ans = m;
-                e = m-1;
+                e = m - 1;
             } else {
-                s = m+1;
+                s = m + 1;
             }
         }
+
+        return (int) ans;
+    }
+
+    private boolean isPossible(int[] nums, long m, int k) {
+
+        long count = 0;
         
-        return (int)ans;
-    }
-    private boolean isPossible(int[] piles, long m, int h) {
-        long totalHour = 0;
-        for(int pile : piles) {
-            totalHour += Math.ceil((double)pile/m);
+        for (int num : nums) {
+            count +=  Math.ceil((double)num/m);
+            
         }
-        return totalHour <= h ? true : false;
+
+        return count <= k ? true : false;
     }
+
 }

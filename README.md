@@ -206,6 +206,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0347-top-k-frequent-elements) |
 | [0377-combination-sum-iv](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0377-combination-sum-iv) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0410-split-array-largest-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0416-partition-equal-subset-sum) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0474-ones-and-zeroes](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0474-ones-and-zeroes) |
@@ -428,6 +429,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0410-split-array-largest-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0410-split-array-largest-sum) |
 | [0528-random-pick-with-weight](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0528-random-pick-with-weight) |
 | [0704-binary-search](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0713-subarray-product-less-than-k) |
@@ -453,6 +455,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0209-minimum-size-subarray-sum) |
+| [0410-split-array-largest-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0523-continuous-subarray-sum) |
 | [0528-random-pick-with-weight](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0560-subarray-sum-equals-k) |
@@ -554,6 +557,7 @@
 | [0312-burst-balloons](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0377-combination-sum-iv) |
+| [0410-split-array-largest-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0494-target-sum) |
@@ -604,6 +608,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0316-remove-duplicate-letters](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0402-remove-k-digits) |
+| [0410-split-array-largest-sum](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0410-split-array-largest-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0763-partition-labels](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/Ruchita-22/LeetCodeRepository/tree/master/0767-reorganize-string) |
